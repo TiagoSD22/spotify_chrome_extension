@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Spotify Theme Changer",
+  "version": "1.0.0",
+  "description": "Automatically set Chrome themes based on random songs from your Spotify playlists",
+  "permissions": [
+    "storage",
+    "management"
+  ],
+  "host_permissions": [
+    "https://accounts.spotify.com/*",
+    "https://api.spotify.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
